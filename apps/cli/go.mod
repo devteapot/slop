@@ -1,12 +1,13 @@
 module github.com/slop-ai/slop-cli
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/charmbracelet/bubbles v0.20.0
 	github.com/charmbracelet/bubbletea v1.3.4
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/devteapot/slop/packages/go/slop-ai v0.0.0
+	nhooyr.io/websocket v1.8.17
 )
 
 require (
@@ -26,10 +27,9 @@ require (
 	github.com/muesli/termenv v0.16.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/sync v0.11.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.3.8 // indirect
-	nhooyr.io/websocket v1.8.17 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace github.com/devteapot/slop/packages/go/slop-ai => ../../packages/go/slop-ai
